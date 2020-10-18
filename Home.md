@@ -1,1 +1,2 @@
+- [2020年アップデート対象ファイル一覧](Update-2020)
 - [表記ゆれ](spelling-inconsistencies)
