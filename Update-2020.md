@@ -1,11 +1,11 @@
 - ファイル数：105
-- 更新完了：17
+- 更新完了：18
 
 |     | File                                     | Phase | Ins | Upd | Del |   Status    |
 |----:|:-----------------------------------------|:-----:|----:|----:|----:|:-----------:|
 |   1 | ~~SUMMARY~~                              |   1   |     |     |     |    DONE     |
 |   2 | ~~title-page~~                           |   1   |     |     |     |    DONE     |
-|   3 | foreword                                 |   2   |   0 |   1 |   0 | **IN-PROG** |
+|   3 | ~~foreword~~                             |   2   |   0 |   1 |   0 |    DONE     |
 |   4 | ch00-00-introduction                     |   2   |  11 |  21 |   4 |  **TODO**   |
 |   5 | ~~ch01-00-getting-started~~              |   2   |   0 |   0 |   0 |    DONE     |
 |   6 | ~~ch01-01-installation~~                 |   1   |     |     |     |    DONE     |
