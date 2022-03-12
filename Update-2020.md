@@ -1,5 +1,5 @@
 - ファイル数：105
-- 更新完了：19
+- 更新完了：21
 
 |     | File                                     | Phase | Ins | Upd | Del |   Status    |
 |----:|:-----------------------------------------|:-----:|----:|----:|----:|:-----------:|
@@ -37,7 +37,7 @@
 |  32 | ~~ch07-04-bringing-paths-into-scope ..~~ |   1   |     |     |     |    DONE     |
 |  33 | ~~ch07-05-separating-modules-into-d ..~~ |   1   |     |     |     |    DONE     |
 |  34 | ch08-00-common-collections               |   2   |   1 |   4 |   0 |  **TODO**   |
-|  35 | ch08-01-vectors                          |   2   |  26 |  12 |  72 | **IN-PROG** |
+|  35 | ~~ch08-01-vectors~~                      |   2   |  26 |  12 |  72 |    DONE     |
 |  36 | ch08-02-strings                          |   2   |  19 |  19 |  53 |  **TODO**   |
 |  37 | ch08-03-hash-maps                        |   2   |  40 |  26 |  88 |  **TODO**   |
 |  38 | ch09-00-error-handling                   |   2   |   0 |   6 |   0 |  **TODO**   |
@@ -47,7 +47,7 @@
 |  42 | ch10-00-generics                         |   2   |   3 |   5 |  64 |  **TODO**   |
 |  43 | ch10-01-syntax                           |   2   |  18 |   6 | 154 |  **TODO**   |
 |  44 | ~~ch10-02-traits~~                       |   1   |     |     |     |    DONE     |
-|  45 | ch10-03-lifetime-syntax                  |   2   |  55 |  17 | 192 | **IN-PROG** |
+|  45 | ~~ch10-03-lifetime-syntax~~              |   2   |  55 |  17 | 192 |    DONE     |
 |  46 | ch11-00-testing                          |   2   |   0 |   2 |   0 |  **TODO**   |
 |  47 | ~~ch11-01-writing-tests~~                |   2   |     |     |     |    DONE     |
 |  48 | ch11-02-running-tests                    |   2   |  22 |   6 | 133 |  **TODO**   |
