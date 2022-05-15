@@ -65,6 +65,7 @@ TranslationTable.md では末尾の長音記号を省く方向になっている
 # 誤字？
 
 - スバリ・・・「ズバリ」のタイポ？ ズバリも良い訳ではなさそう（[#133](https://github.com/rust-lang-ja/book-ja/pull/133)）
+  → いったん「ズバリ」に変更した（[#206](https://github.com/rust-lang-ja/book-ja/pull/206)、[#210](https://github.com/rust-lang-ja/book-ja/pull/210)）
 
 # 訳語の変更
 
